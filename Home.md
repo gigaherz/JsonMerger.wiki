@@ -18,7 +18,7 @@ This mod enables merging for:
 * Structures*
 
 \* This mod CANNOT modify the default dimension/biome/structure definitions, only allows merging between json files. 
-This means if you want to patch the vanilla defaults, you will need to first export the vanilla defaults to json (or use an existing vanilla-defaults datapack),
+This means if you want to patch the vanilla defaults, you will need to first export the vanilla defaults to json ([or use an existing vanilla-defaults datapack](https://github.com/slicedlime/examples/raw/80fb4b8418ff3ff5724f4a0438bb422f58960bd9/vanilla_worldgen.zip)),
 and then provide the patch files in your datapack.  
 
 ## How it works
