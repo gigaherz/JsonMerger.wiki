@@ -31,8 +31,6 @@ Json Merger has a small coremod that patches two method calls:
 
 ## How to use it
 
-This feature is available on specific supported json files (eg, loot tables).
-
 Json objects can contain a "_jm_combine" key, which should itself be a json object. 
 
 By default, all json files start in "overwrite" mode, which returns the file as-is, maintaining the default vanilla behaviour. 
@@ -76,3 +74,7 @@ That is, the following object:
 ```
 
 is equivalent to the primitive `1`. 
+
+## Example
+
+There's an example in the repository, [here](https://github.com/gigaherz/JsonMerger/blob/master/src/test/resources/data/minecraft/loot_tables/entities/cow.json).
