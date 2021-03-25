@@ -26,7 +26,7 @@ and then provide the patch files in your datapack.
 Json Merger has a small coremod that patches two method calls:
 
 1. The call to `JSONUtils.fromJson` in `JsonReloadListener#prepare`, which handles loading datapack jsons such as loot tables.
-2. The call to `JsonParser#prepare` in the `func_241879_a` method from the anonymous impl of `WorldSettingsImport.IResourceAccess` contained in `func_244345_a`,
+2. **[Non-lite version only]** The call to `JsonParser#prepare` in the `func_241879_a` method from the anonymous impl of `WorldSettingsImport.IResourceAccess` contained in `func_244345_a`,
  which handles loading the json files for worldgen settings.
 
 ## How to use it
